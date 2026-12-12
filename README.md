@@ -1,5 +1,7 @@
 # Nano's Magic Show — Tribute
 
+![Concept art: Nano the caped magician conjures doves, a rabbit and a burst of stars on a red-curtained stage.](docs/concept-art.svg)
+
 A point-and-click magic-show tribute to the fan-made PicoToons Scratch episode "Nano's Magic Show." Click props on stage to make Nano perform six classic tricks — hat to rabbit, candle to flash, vase to doves — earn applause, and take a bow at the finale.
 
 ## Overview
