@@ -1,1 +1,1 @@
-A point-and-click magic-show tribute to the fan-made PicoToons Scratch episode. Click props on Nano's stage to perform six classic tricks — hat to rabbit, candle to flash, vase to doves — earn applause, and take a bow at the finale.
+Click props on stage to perform six classic magic tricks, earn applause and take a bow.

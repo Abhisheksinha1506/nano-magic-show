@@ -1,4 +1,4 @@
-// Nano's Magic Show — headless smoke test
+// Velvet Curtain Tricks — headless smoke test
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');

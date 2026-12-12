@@ -1,4 +1,4 @@
-// Nano's Magic Show — magic trick data
+// Velvet Curtain Tricks — magic trick data
 window.NM_DATA = {
   // each trick: prop on stage, wand wave, result prop, applause value
   TRICKS: [

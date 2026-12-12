@@ -1,4 +1,4 @@
-// Nano's Magic Show — input shell + loop
+// Velvet Curtain Tricks — input shell + loop
 (function () {
 'use strict';
 const SIM = window.NM_SIM;

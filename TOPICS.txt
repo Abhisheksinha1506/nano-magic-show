@@ -1,5 +1,6 @@
-magic
-point-and-click
 html5
-tribute
-scratch
+point-and-click
+fan-game
+browser-game
+html5-canvas
+javascript

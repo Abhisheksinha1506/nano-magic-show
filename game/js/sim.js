@@ -1,4 +1,4 @@
-// Nano's Magic Show — simulation core
+// Velvet Curtain Tricks — simulation core
 (function () {
 'use strict';
 const D = window.NM_DATA;
@@ -21,7 +21,7 @@ function start(s) {
   Object.assign(s, newGame());
   s.scene = 'play';
   s.stage = 'intro';
-  s.message = 'The audience settles. Nano raises the wand — click a prop to perform its trick.';
+  s.message = 'The audience settles. Milo raises the wand — click a prop to perform its trick.';
   s.messageT = 4;
 }
 
@@ -73,7 +73,7 @@ function update(s, dt) {
 function bow(s) {
   if (s.scene === 'play' && s.stage === 'finale' && !s.anim) {
     s.stage = 'bow';
-    s.message = 'Nano bows. The crowd goes wild!';
+    s.message = 'Milo bows. The crowd goes wild!';
     s.messageT = 3;
   }
 }

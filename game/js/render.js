@@ -1,4 +1,4 @@
-// Nano's Magic Show — canvas renderer
+// Velvet Curtain Tricks — canvas renderer
 (function () {
 'use strict';
 const D = window.NM_DATA;
@@ -53,13 +53,13 @@ function drawStage(s, mouse) {
   ctx.fillStyle = '#3d2a18'; ctx.fillRect(W * 0.14, H * 0.55, W * 0.72, H * 0.27);
   ctx.fillStyle = '#4d3620'; ctx.fillRect(W * 0.14, H * 0.55, W * 0.72, H * 0.03);
 
-  // spotlight on Nano
+  // spotlight on Milo
   const [nx, ny] = px(0.5, 0.32);
   const spot = ctx.createRadialGradient(nx, ny, 10, nx, ny, H * 0.5);
   spot.addColorStop(0, 'rgba(255,240,180,0.35)'); spot.addColorStop(1, 'rgba(255,240,180,0)');
   ctx.fillStyle = spot; ctx.fillRect(0, 0, W, H);
 
-  drawNano(s, nx, ny);
+  drawMilo(s, nx, ny);
 
   // props
   for (const t of D.TRICKS) {
@@ -80,7 +80,7 @@ function drawStage(s, mouse) {
   }
 }
 
-function drawNano(s, x, y) {
+function drawMilo(s, x, y) {
   // little magician: hat, face, cape, wand arm
   const bob = Math.sin(s.t * 2) * 3;
   ctx.save(); ctx.translate(x, y + bob);
@@ -230,7 +230,7 @@ function drawResult(s, t) {
 function drawWand(s, mouse) {
   if (!mouse || mouse.x === undefined) return;
   const [x, y] = px(D.WAND.x, D.WAND.y);
-  // arm line from Nano to wand
+  // arm line from Milo to wand
   const [nx, ny] = px(0.5, 0.4);
   ctx.strokeStyle = '#e8c9a0'; ctx.lineWidth = 8; ctx.lineCap = 'round';
   ctx.beginPath(); ctx.moveTo(nx + 10, ny); ctx.lineTo(x, y); ctx.stroke();
@@ -296,11 +296,11 @@ function drawTitle() {
   ctx.fillStyle = '#0d0716'; ctx.fillRect(0, 0, W, H);
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   ctx.fillStyle = '#ffd23f'; ctx.font = 'bold 52px Georgia,serif';
-  ctx.fillText("Nano's Magic Show", W / 2, H / 2 - 60);
+  ctx.fillText("Velvet Curtain Tricks", W / 2, H / 2 - 60);
   ctx.fillStyle = '#c9b8e8'; ctx.font = '18px Georgia,serif';
-  ctx.fillText('A PicoToons cancelled-episode tribute', W / 2, H / 2 - 20);
+  ctx.fillText('Unofficial fan game', W / 2, H / 2 - 20);
   ctx.fillStyle = '#8aa8c8'; ctx.font = '15px monospace';
-  ctx.fillText('Click a prop on stage to make Nano perform its trick', W / 2, H / 2 + 30);
+  ctx.fillText('Click a prop on stage to make Milo perform its trick', W / 2, H / 2 + 30);
   ctx.fillText('Complete all 6 tricks, then take a bow', W / 2, H / 2 + 55);
   ctx.fillStyle = '#5fd35f'; ctx.font = '16px monospace';
   ctx.fillText('Click or press Enter to begin the show', W / 2, H / 2 + 100);
