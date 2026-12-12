@@ -78,7 +78,7 @@ The implementation splits cleanly into a DOM-free simulation (`sim.js`) that own
 ## Roadmap / Known Issues
 
 - No Scratch block logic is reproduced — only the theme is honored.
-- No sound, Scratch-style sprites, or fan-animation character likenesses.
+- No sound, Scratch-style sprites, or outside character likenesses.
 - Tricks are a fixed sequence of six; no procedural variation.
 
 ## Credits
