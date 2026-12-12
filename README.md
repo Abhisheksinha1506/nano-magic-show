@@ -4,7 +4,7 @@
 
 Click props on stage to perform six classic magic tricks, earn applause and take a bow.
 
-> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
+> Inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
 **Play it:** https://velvet-curtain-tricks.vercel.app
 

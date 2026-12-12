@@ -298,7 +298,7 @@ function drawTitle() {
   ctx.fillStyle = '#ffd23f'; ctx.font = 'bold 52px Georgia,serif';
   ctx.fillText("Velvet Curtain Tricks", W / 2, H / 2 - 60);
   ctx.fillStyle = '#c9b8e8'; ctx.font = '18px Georgia,serif';
-  ctx.fillText('Unofficial fan game', W / 2, H / 2 - 20);
+  ctx.fillText('Six tricks to win the crowd', W / 2, H / 2 - 20);
   ctx.fillStyle = '#8aa8c8'; ctx.font = '15px monospace';
   ctx.fillText('Click a prop on stage to make Milo perform its trick', W / 2, H / 2 + 30);
   ctx.fillText('Complete all 6 tricks, then take a bow', W / 2, H / 2 + 55);
